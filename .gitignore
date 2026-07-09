@@ -1,0 +1,13 @@
+# Python / Django
+.venv/
+__pycache__/
+db.sqlite3
+.env
+media/
+
+# React / Node
+node_modules/
+dist/
+
+# Editor
+.idea/
